@@ -1,23 +1,24 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe 03 - Projet IZIPLAN
 
 ## Membres du groupe
 
-Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
---- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
-
+Nom               | Pseudo Github  | US personnelle décrite | US personelle implémentée 
+------------------| -------------  | ---------- | ----------
+Alexandre Brugger | Aleex8         | [Lien US]  | [Lien US] 
+Eliott Habanski   | eliotthbn      | [Lien US]  | [Lien US] 
+Hugo Neut         | hneut202216    | [Lien US]  | [Lien US] 
+Hugo Troonbeeckx  | hugotnbx       | [Lien US]  | [Lien US] 
+Robin Pongenty    | robii06        | [Lien US]  | [Lien US]
+Weili Zheng       | 0ropo          | [Lien US]  | [Lien US] 
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+L'application vise à simplifier l'organisation d'événements privés face aux défis des réseaux sociaux, ciblant les utilisateurs souhaitant une expérience conviviale. Notre équipe d'étudiants, ayant vécu ces difficultés, a conçu des fonctionnalités adaptées pour répondre aux besoins des organisateurs.
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+Front end : Angular avec une couche d'Ionic  
+Back end : Nest JS
 * ... 
 
 ## Site du projet
@@ -33,4 +34,3 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ...
-
