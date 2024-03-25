@@ -17,9 +17,9 @@ L'application vise à simplifier l'organisation d'événements privés face aux 
 
 ## Technologies choisies
 
-Front end : Angular avec une couche d'Ionic  
-Back end : Nest JS
-* ... 
+* Front end : Angular avec une couche d'Ionic  
+
+* Back end : Nest JS 
 
 ## Site du projet
 
