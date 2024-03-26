@@ -45,7 +45,12 @@ Garantir la sécurité et l'intégrité de l'application en mettant en place des
 
 ## Maquettes
 
-
+![2](https://github.com/hugotnbx/projet_dev3_soiree/assets/145661967/8c13466c-8109-4b5e-b2d1-f655acfe8456)
+![3](https://github.com/hugotnbx/projet_dev3_soiree/assets/145661967/1a688f6e-2e7f-4e93-9ad9-58c241dc805d)
+![4](https://github.com/hugotnbx/projet_dev3_soiree/assets/145661967/7862e417-ef23-4dd7-8a8b-a90ffa0facfa)
+![5](https://github.com/hugotnbx/projet_dev3_soiree/assets/145661967/e2c47e70-0c8f-4c24-9797-d8a4b5d22541)
+![6](https://github.com/hugotnbx/projet_dev3_soiree/assets/145661967/4b949593-ec7d-45d2-bfb1-6bacbf56b14f)
+![7](https://github.com/hugotnbx/projet_dev3_soiree/assets/145661967/9afbb509-b0d7-4f10-ad37-3f0d45039578)
 
 # 3. User Stories
 
