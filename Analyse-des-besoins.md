@@ -20,6 +20,8 @@
 
 [notamment son domaine d'activité, son entreprise, etc... ]
 
+Guilhem Brancart est notre client pour ce projet. Il est étudiant en 3e année de Marketing à l'EPHEC. C'est une jeune homme de 21 ans entreprenant qui consacre beaucoup de temps dans une entreprise dont le but est d'informer la jeunesse belge afin de pouvoir voter de manière infromé.
+
 ## 1.2 Contacts avec le client
 
 ### 1.2.1 Organisation des interactions avec le client
@@ -31,9 +33,9 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
+|  13/02/2024  | But principal de l'application, sécurisation des profils et des demandes d'invations, organisation visuelle et fonctionnelle de l'application, conditions pour rentrer dans un évènement et modifcation de ces conditions une fois rentré dans l'évènement (ex : être bob pour une soirée ou non, la nourriture et les boisson que lesinvités apportent, ...), fonctionnalités avancées (ex : galerie photo de chaque évènement)|  Positif, le client a confiance en nous.                  |
 |              |                       |                    |
-|              |                       |                    |
-|              |                       |                    |
+
 
 
 # 2. Description du Projet
