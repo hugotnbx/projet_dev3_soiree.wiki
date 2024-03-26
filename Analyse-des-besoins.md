@@ -45,11 +45,14 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 ## 2.2. Description du besoin 
 
 _[claire et complète + comment il se débrouille actuellement]_
-En ce moment, lorsqu'une personne organise un évènement, il utilise un réseau social afin de créer un groupe d'amis et toute l'organisation se fait dans la messagerie de ce groupe d'amis. L'organisateur peut y faire des sondagse afin d'organiser la soirée mais à part envoyer des messages et faire des sondage il ne peut rien faire d'autres. De plus envoyer des messages pour chaque partie de l'organisation de l'évènement (tel que organiser les nombre de gens qui viennent, la nourriture et les boissons que chacun amène, savoir qui vient à quelle heure, etc) devient très longs et très fatiguant pour l'organisateur, sachant qu'il a du travail et une vie à côté. Notre client, ayant organisé de plusieurs soirées, nous demande de créer une application qui faciliterait l'organisation de futurs évènement et lui économisera beaucoup de temps et d'énergie.
+En ce moment, lorsqu'une personne organise un évènement, il utilise un réseau social afin de créer un groupe d'amis et toute l'organisation se fait dans la messagerie de ce groupe d'amis. L'organisateur peut y faire des sondages afin d'organiser la soirée mais à part envoyer des messages et faire des sondage il ne peut rien faire d'autres. De plus envoyer des messages pour chaque partie de l'organisation de l'évènement (tel que organiser les nombre de gens qui viennent, la nourriture et les boissons que chacun amène, savoir qui vient à quelle heure, etc) devient très longs et très fatiguant pour l'organisateur, sachant qu'il a du travail et une vie à côté. Notre client, ayant organisé plusieurs soirées, nous demande de créer une application qui faciliterait l'organisation de futurs évènements et lui économisera beaucoup de temps et d'énergie.
 
 ## 2.3. Solution imaginée avec le client 
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
+
+L'objectif du projet, étant de faciliter l'organisation d'évènements pour notre client, nous ferons cela en créant une application qui permettra de gérer les évènements, le nombre d'invités ainsi que leur rôle dans l'évènement et ce qu'ils apportent à l'évènement. Une vision de l'application est montré à l'aide de maquettes développées au point 2b.
+
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
 _En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
