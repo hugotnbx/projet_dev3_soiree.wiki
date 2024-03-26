@@ -16,3 +16,5 @@ Une fois que l'implémentation de la fonctionnalité est terminée, on peut merg
 Git flow est une manière de travailler en groupe pour implémenter au fur et a mesure chaque fonctionnalité. Son utilisation est très intéressante car elle permet au groupe de chacun travailler efficacement sur une fonctionnalité sur une branche unique. Il est important de bien maitriser des outils comme merge et rebase pour utiliser ce workflow.
 
 ### 1.2. Justification
+
+Nous avons choisi d'utiliser ce workflow car il permet de collaborer facilement ensemble et de facilement savoir qui travaille sur quoi à tout moment. C'est important pour nous car nous sommes 6 dans le groupe et ce workflow nous permet donc de bien structurer la répartition de travail. Chacun peut travailler sur une fonctionnalité en y créant une branche associée. On peut également travailler sereinement sur notre branche, et donc sur notre fonctionnalité tout en étant sûr de ne pas gâcher le travail d'un autre. 
