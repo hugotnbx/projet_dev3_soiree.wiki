@@ -10,7 +10,7 @@ Nous avons choisi l'option d'utiliser Git flow.
 
 # Explication :
 
-Git flow impose l'utilisation de plusieurs branche comme "main" , "develop" et d'autre branche supplémentaire pour chaque fonctionnalité.
-au fur et a messure de l'implémentation chaque personne va crée un branche supplémentaire pour chaque fonctionnalité sur base de la branche "develop" si elle a été éditer. par la suite si la branche "develop" est complet et que tout le monde est satisfait , il faut l'implémenter sur la branche "main" .La branche "main" sera celle qui sera en production constante.
+Git flow impose l'utilisation de plusieurs branches comme "main" , "develop". Une branche supplémentaire est créé à partir de la branche "develop" à chaque fois qu'on travaille sur une nouvelle fonctionnalité.
+Une fois que l'implémentation de la fonctionnalité est terminée, on peut merge la branche créé spécialement pour l'implémentation de la fonctionnalité avec la branche "develop". La branche "develop" peut seulement être merge avec la branche "main" lorsque celle-ci possède une version fonctionnel et stable de l'application. La branche "main" sera celle qui sera en production constante.
 
-Git flow est une manière de travailler en groupe pour implémenter au fur et a mesure chaque fonctionnalité. Son utilisation est très intérresent car elle permet que chaque personne puisse travailler en groupe sans déranger les autre , les branche sont la clé de Git flow , elle sont très important , il faut donc savoir les utiliser(merge ,rebase).
+Git flow est une manière de travailler en groupe pour implémenter au fur et a mesure chaque fonctionnalité. Son utilisation est très intéressante car elle permet au groupe de chacun travailler efficacement sur une fonctionnalité sur une branche unique. Il est important de bien maitriser des outils comme merge et rebase pour utiliser ce workflow.
