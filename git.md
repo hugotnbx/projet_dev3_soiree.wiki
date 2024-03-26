@@ -8,7 +8,11 @@
 
 Dans le cadre de ce projet, nous avons choisi d'utiliser le workflow Git flow.
 
+### 1.1. Explication
+
 Git flow impose l'utilisation de plusieurs branches comme "main", "develop". Une branche supplémentaire est créé à partir de la branche "develop" à chaque fois qu'on travaille sur une nouvelle fonctionnalité.
 Une fois que l'implémentation de la fonctionnalité est terminée, on peut merge la branche créé spécialement pour l'implémentation de la fonctionnalité avec la branche "develop". La branche "develop" peut seulement être merge avec la branche "main" lorsque celle-ci possède une version fonctionnel et stable de l'application. La branche "main" sera celle qui sera en production constante.
 
 Git flow est une manière de travailler en groupe pour implémenter au fur et a mesure chaque fonctionnalité. Son utilisation est très intéressante car elle permet au groupe de chacun travailler efficacement sur une fonctionnalité sur une branche unique. Il est important de bien maitriser des outils comme merge et rebase pour utiliser ce workflow.
+
+### 1.2. Justification
