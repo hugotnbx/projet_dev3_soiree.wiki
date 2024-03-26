@@ -17,7 +17,9 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 * Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
-* Administrateur d'un évènement : Rôle de la personne qui créé un évènement et qui y invite d'autres personnes.
+* Administrateur d'un évènement : Rôle de la personne qui a créé un évènement et qui possède les droits pour le modifier et le gérer.
+
+* Participant à un évènement : Rôle de la personne qui a été invitée à un évènement et qui peut uniquement consulter les informations qui y sont associées.
 
 # 2. EPICs
 
