@@ -17,4 +17,4 @@ Git flow est une manière de travailler en groupe pour implémenter au fur et a 
 
 ### 1.2. Justification
 
-Nous avons choisi d'utiliser ce workflow car il permet de collaborer facilement ensemble et de facilement savoir qui travaille sur quoi à tout moment. C'est important pour nous car nous sommes 6 dans le groupe et ce workflow nous permet donc de bien structurer la répartition de travail. Chacun peut travailler sur une fonctionnalité en y créant une branche associée. On peut également travailler sereinement sur notre branche, et donc sur notre fonctionnalité tout en étant sûr de ne pas gâcher le travail d'un autre. 
+Nous avons choisi d'utiliser ce workflow car il permet de collaborer facilement ensemble et de facilement savoir qui travaille sur quoi à tout moment. C'est important pour nous car nous sommes 6 dans le groupe et ce workflow nous permet donc de bien structurer la répartition du travail. Chacun peut travailler sur une fonctionnalité en y créant une branche associée. On peut également travailler sereinement sur notre branche, et donc sur notre fonctionnalité tout en étant sûr de ne pas gâcher le travail d'un autre. 
