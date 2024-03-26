@@ -6,25 +6,22 @@
 
 # 1. Backend
 
-NestJS et Mysql
+On a choisi d'utiliser NestJS pour le backend.
+
 ## 1.1 Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
-
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+On a choisi de travailler avec NestJS parce que ce framework reprend la même structure qu'Angular. Comme Ionic notre technologie frontend est créée sur base d'Angular on a choisi d'utiliser NestJS pour suivre une seule courbe d'apprentissage.
 
 # 2. Backend : base de données
 
-On a choisi de travailler avec NestJS et une base de données Mysql. NestJS reprend la même structure qu'Angular. Comme Ionic notre technologie front-end est créée sur base d'Angular on a choisi d'utiliser NestJS pour suivre une seule courbe d'apprentissage.
+On a choisi d'utiliser mysql. 
+
 
 ## 2.1 Justification du choix 
 
 # 3. Frontend
 
+Ionic
 
 ## 3.1 Justification du choix 
 
