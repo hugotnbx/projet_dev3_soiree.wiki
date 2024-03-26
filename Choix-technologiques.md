@@ -6,8 +6,7 @@
 
 # 1. Backend
 
-**[Technologies choisies avec justification]**
-
+NestJS et Mysql
 ## 1.1 Justification du choix 
 
 [Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
@@ -20,16 +19,16 @@ Exemples de ce qu'il ne faut pas faire :
 
 # 2. Backend : base de données
 
-**[Technologies choisies avec justification]**
+On a choisi de travailler avec NestJS et une base de données Mysql. NestJS reprend la même structure qu'Angular. Comme Ionic notre technologie front-end est créée sur base d'Angular on a choisi d'utiliser NestJS pour suivre une seule courbe d'apprentissage.
 
 ## 2.1 Justification du choix 
 
 # 3. Frontend
 
-**[Technologies choisies avec justification]**
 
 ## 3.1 Justification du choix 
 
+Nous avons choisi Ionic comme technologie frontend car notre client voulait une application mobile. Ionic est une couche supplémentaire sur Angular. Nous avons choisi cette technologie pour faciliter le cross-plateforme si plus tard nous devons choisir d'étendre les supports accueillant l'application.
 
 # 4. Autres choix
 
