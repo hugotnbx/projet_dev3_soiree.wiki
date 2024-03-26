@@ -15,7 +15,13 @@
 ```
 ## 1. Choix de conception pour l'API
 
+
+
 ## 2. Documentation de l'API
 _Lien vers la doc, ou directement la documentation_
 
 ## 3. Outils utilisés pour développer et tester l'API 
+
+Pour développer l'api nous avons tout d'abord utiliser mysql grâce a docker compose et par après le lier a nestjs pour que dans nestjs nous puissons décrire et établir toutes les tables et type de requête.
+
+Pour tester l'API nous avons utiliser "Thunder Client", une extension VSCode , elle permet de tester chaque type de requête que ce soit get,post,put ou delete. 
