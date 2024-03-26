@@ -19,6 +19,8 @@ On a choisi d'utiliser mysql.
 
 ## 2.1 Justification du choix 
 
+On a choisi d'utiliser Mysql car nous savons qu'il s'agit d'un SGBD qui possède une bonne compatibilité avec de nombreux framework et langages. Cela nous permet d'être sur que nous avons une SGBD compatible avec nos technologies.
+
 # 3. Frontend
 
 Ionic
