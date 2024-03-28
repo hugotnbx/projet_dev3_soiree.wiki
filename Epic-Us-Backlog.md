@@ -111,7 +111,7 @@ Garantir la sécurité et l'intégrité de l'application en mettant en place des
 > En tant qu'utilisateur, je veux recevoir des notifications en temps réel concernant les invitations et les changements d'informations à la soirée afin d'être tenu à jour des dernières nouvelles.
 
 * US 2.14 - Rôles
-> En tant qu'organisateur, je veux pouvoir attribuer des rôles aux participants, tels que hôte, modo, invité, afin d'avoir une gestion claire et organisée de la soirée.
+> En tant que participant, je souhaite pouvoir choisir un rôle afin de participer activement à l’évènement.
 
 * US 2.15 - Gestion des lits
 > En tant qu'organisateur, je souhaite avoir la possibilité de gérer les disponibilités des lits pour les participants qui souhaitent rester loger après la soirée.
