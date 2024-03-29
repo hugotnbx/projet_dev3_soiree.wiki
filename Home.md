@@ -4,7 +4,7 @@
 
 Nom               | Pseudo Github  | US personnelle décrite | US personelle implémentée 
 ------------------| -------------  | ---------- | ----------
-Alexandre Brugger | Aleex8         | [Lien US]  | [Lien US] 
+Alexandre Brugger | Aleex8         | [[Lien US](https://github.com/hugotnbx/projet_dev3/issues/10)]  | [Lien US] 
 Eliott Habanski   | eliotthbn      | [Lien US]  | [Lien US] 
 Hugo Neut         | hneut202216    | [Lien US]  | [Lien US] 
 Hugo Troonbeeckx  | hugotnbx       | [Lien US]  | [Lien US] 
