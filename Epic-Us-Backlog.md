@@ -98,8 +98,8 @@ Garantir la sécurité et l'intégrité de l'application en mettant en place des
 * US 2.9 - Dresser une liste des besoins de l'évènement
 > En tant qu'utilisateur et administrateur de l'évènement, je veux pouvoir dresser une liste des besoins de l'évènement afin que les invités sachent ce qu'ils doivent apporter.
 
-* US 2.10 - Consulter une liste des participants de la soirée
-> En tant qu'utilisateur et organisateur, je veux avoir la possibilité de consulter une liste des participants à une soirée spécifique afin de connaître les personnes présentes.
+* US 2.10 - Consulter une liste des participants de l'événement
+> En tant qu'utilisateur et organisateur, je veux avoir la possibilité de consulter une liste des participants à un événement spécifique afin de connaître les personnes présentes.
 
 * US 2.11 - Consulter une liste des BOBS (pop-up demande)
 > En tant qu'utilisateur et organisateur, je souhaite pouvoir consulter une liste des BOBS (conducteurs sobres) disponibles, avec un pop-up qui demande si une personne accepte d'être bob afin d'offrir aux participants de s'arranger entre eux.
