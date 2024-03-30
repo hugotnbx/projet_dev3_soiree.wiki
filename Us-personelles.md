@@ -29,7 +29,14 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
 
-
+Nom               | Pseudo Github  | US personnelle décrite 
+------------------| -------------  | ---------- | ----------
+Alexandre Brugger | Aleex8         | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/10) 
+Eliott Habanski   | eliotthbn      | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/9)  
+Hugo Neut         | hneut202216    | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/11)  
+Hugo Troonbeeckx  | hugotnbx       | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/8) 
+Robin Pongenty    | robii06        | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/12)  
+Weili Zheng       | 0ropo          | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/5)  
 
 
 
