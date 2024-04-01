@@ -47,6 +47,7 @@ Garantir la sécurité et l'intégrité de l'application en mettant en place des
 ![5](https://github.com/hugotnbx/projet_dev3_soiree/assets/145661967/e2c47e70-0c8f-4c24-9797-d8a4b5d22541)
 ![6](https://github.com/hugotnbx/projet_dev3_soiree/assets/145661967/4b949593-ec7d-45d2-bfb1-6bacbf56b14f)
 ![7](https://github.com/hugotnbx/projet_dev3_soiree/assets/145661967/9afbb509-b0d7-4f10-ad37-3f0d45039578)
+![creation_event](https://github.com/hugotnbx/projet_dev3_soiree/assets/145661967/06239184-0cae-4ddb-9f53-0fa68eefd0b8)
 
 # 3. User Stories
 
