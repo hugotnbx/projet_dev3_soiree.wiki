@@ -17,8 +17,12 @@
 
 ## 1.2 Diagramme de classes UML
 
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
+### Diagramme de classes
+
+![diagramme_UML](https://github.com/hugotnbx/projet_dev3_soiree/assets/145661967/3d74f085-d06c-4677-b828-aaf4d171e1c0)
+
+### Explication textuelle du diagramme de classes
+
 
 
 # 2. Schémas, diagrammes et infos
