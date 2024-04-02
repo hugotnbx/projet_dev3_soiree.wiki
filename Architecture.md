@@ -12,8 +12,7 @@
 
 ## 1.1 Organisation du code
 
-
-
+![backend_architecture](https://github.com/hugotnbx/projet_dev3_soiree/assets/145661967/be34bc8e-6070-4824-92da-fa1f04def188)
 
 ## 1.2 Diagramme de classes UML
 
