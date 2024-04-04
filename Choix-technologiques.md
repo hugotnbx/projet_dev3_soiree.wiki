@@ -6,7 +6,7 @@
 
 # 1. Backend
 
-On a choisi d'utiliser NestJS pour le backend.
+NestJS
 
 ## 1.1 Justification du choix 
 
@@ -14,8 +14,7 @@ Nous avons choisi de travailler avec NestJS parce que ce framework reprend la m√
 
 # 2. Backend : base de donn√©es
 
-On a choisi d'utiliser mysql. 
-
+Mysql  
 
 ## 2.1 Justification du choix 
 
