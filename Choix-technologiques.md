@@ -10,9 +10,9 @@ NestJS
 
 ## 1.1 Justification du choix 
 
-Pour le backend, nous avons choisi de travailler avec le framework NestJS. C'est un framework qui utilise une structure similaire à celle d'Angular qui est la technologie que nous utilisons en frontend. 
+Pour le backend, nous avons choisi de travailler avec le framework NestJS. C'est un framework qui utilise une structure similaire à celle d'Angular qui est la technologie que nous utilisons en frontend. Cela nous garantit une cohérence dans l'architecture de notre application.
 
-En utilisant ce framework, nous pouvons développer une API RESTful qui nous sera utile pour pouvoir séparer les différentes ressources et les rendre accessible via leurs URI personnelles. Il nous permettra de facilement définir nos routes car il dispose d'un système de routage intégré. 
+En utilisant NestJS, nous pouvons créer une API RESTful qui nous sera utile pour pouvoir séparer les différentes ressources et les rendre accessible via leurs URI personnelles. Le framework dispose d'un système de routage intégré, ce qui facilite grandement la définition et la gestion de nos routes.
 
 NestJS est également équipé de fonctions standardisées qui sont basées sur les méthodes HTTP basiques telles que GET, POST, PUT ou même DELETE qui permettent de facilement manipuler les ressources.
 
