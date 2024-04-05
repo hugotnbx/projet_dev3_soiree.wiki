@@ -67,3 +67,6 @@ _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisé
 
 ## 4.4 Etudiant 4
 
+## 4.5 Etudiant 5
+
+## 4.6 Etudiant 6
