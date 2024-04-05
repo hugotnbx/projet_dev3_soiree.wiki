@@ -6,7 +6,7 @@ Nom               | Pseudo Github  | US personnelle décrite | US personelle im
 ------------------| -------------  | ---------- | ----------
 Alexandre Brugger | Aleex8         | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/10)  | [Lien US] 
 Eliott Habanski   | eliotthbn      | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/9)  | [Lien US] 
-Hugo Neut         | hneut202216    | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/11)  | [Lien US] 
+Hugo Neut         | hneut202216    | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/13)  | [Lien US] 
 Hugo Troonbeeckx  | hugotnbx       | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/8)  | [Lien US] 
 Robin Pongenty    | robii06        | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/12)  | [Lien US]
 Weili Zheng       | 0ropo          | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/5)  | [Lien US] 
