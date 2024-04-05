@@ -18,11 +18,15 @@ NestJS est également équipé de fonctions standardisées qui sont basées sur 
 
 # 2. Backend : base de données
 
-Mysql  
+MySQL
 
 ## 2.1 Justification du choix 
 
-On a choisi d'utiliser Mysql car nous savons qu'il s'agit d'un SGBD qui possède une bonne compatibilité avec de nombreux framework et langages. Cela nous permet d'être sur que nous avons une SGBD compatible avec nos technologies.
+Nous avons choisi d'utiliser une base de données relationnelle via le SGBD MySQL plutôt que de faire du NoSQL. Le choix de partir sur une base de données relationnelle repose sur le fait de pouvoir avoir une base de donnée structurée où l'on peut directement définir les types de données attendus et les potentielles contraintes. Ce choix nous garantit une forte cohérence des données.
+
+Nous avons choisi d'utiliser le SGBD MySQL car il s'agit d'un SGBD simple à configurer et pour lequel il est facile de gérer la base de données via l'interface graphique ou via la ligne de commande. C'est un SGBD qui est puissant et bien adapté aux applications à haut trafics. 
+
+MySQL est facile à intégrer car il est compatible avec beaucoup de langages de programmation et de frameworks. C'est également un SGBD qui permet de modifier facilement la base de données en fonction de la croissance de l'application. 
 
 # 3. Frontend
 
