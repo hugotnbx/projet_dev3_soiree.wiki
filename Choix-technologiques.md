@@ -39,6 +39,3 @@ Pour le frontend, nous avons choisi de travailler avec les framework Angular et 
 Concernant le choix d'utiliser Angular, nous l'avons choisi plutôt que React ou Vue.js car c'est le framework qui est le mieux intégré pour travailler avec Ionic. L'interface en ligne de commande (Angular CLI) est également un atout majeur car elle permet de créer facilement et rapidement ses composants, services et modules. C'est un outil puissant qui est très utile pour accélérer le processus de développement. 
 
 L'utilisation de TypeScript est également un avantage par rapport à des frameworks comme React et Vue.js. Cela nous permet de plus facilement détecter les potentielles erreurs de programmation durant la phase de développement.
-
-# 4. Autres choix
-
