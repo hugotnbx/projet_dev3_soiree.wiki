@@ -123,6 +123,9 @@ Garantir la sécurité et l'intégrité de l'application en mettant en place des
 * US 2.17 - Confirmations pour l'hôte
 > En tant qu'organisateur, je souhaite recevoir des confirmations de participation des invités afin de permettre une meilleure planification et organisation de la soirée.
 
+* US 2.18 - Rejoindre un événement
+> En tant qu'utilisateur, je souhaite pouvoir accéder à une page me permettant de rejoindre un événement auquel j'ai été invité afin d'être officiellement repris parmi les participants de celui-ci.
+
 * US 3.1 - Ajouter un utilisateur en ami
 > En tant qu'utilisateur, je veux pouvoir ajouter un autre utilisateur à ma liste d'amis afin d’interagir avec lui.
 
