@@ -4,10 +4,10 @@
 
 Nom               | Pseudo Github  | US personnelle décrite | US personelle implémentée 
 ------------------| -------------  | ---------- | ----------
-Alexandre Brugger | Aleex8         | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/10)  | [Lien US] 
+Alexandre Brugger | Aleex8         | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/10)  | [Lien US]
 Eliott Habanski   | eliotthbn      | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/9)  | [Lien US] 
 Hugo Neut         | hneut202216    | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/13)  | [Lien US] 
-Hugo Troonbeeckx  | hugotnbx       | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/8)  | [Lien US] 
+Hugo Troonbeeckx  | hugotnbx       | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/8)  | [Lien US](https://ephec.sharepoint.com/:v:/r/sites/DevIII-tudiants2024-G03-Soires/Documents%20partages/J03%20-%20Soir%C3%A9es/Vid%C3%A9os%20US%20perso/vid%C3%A9o_US_2.8.mp4?csf=1&web=1&e=kNcCmO)
 Robin Pongenty    | robii06        | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/12)  | [Lien US]
 Weili Zheng       | 0ropo          | [Lien US](https://github.com/hugotnbx/projet_dev3/issues/5)  | [Lien US] 
 
