@@ -25,7 +25,6 @@ L'application vise à simplifier l'organisation d'événements privés face aux 
 
 [Accès au site du projet](https://url_to_fill)
 
-
 ## Liens vers les outils
 
 * [Gestionnaire de tâches](https://github.com/users/hugotnbx/projects/2)
