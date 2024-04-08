@@ -88,7 +88,7 @@ Garantir la sécurité et l'intégrité de l'application en mettant en place des
 > En tant qu'utilisateur et administrateur de l'évènement, je veux pouvoir ajouter des informations générales à propos de l'évènement afin de communiquer les détails aux invités.
 
 * US 2.6 - Modifier les informations générales de l'évènement
-> En tant qu'utilisateur et administrateur de l'évènement, je veux pouvoir modifier les informations générales à propos de l'évènement afin de mettre à jour certains détails pour les invités.
+> En tant qu'utilisateur, je veux pouvoir modifier les informations générales à propos de l'évènement afin de mettre à jour certains détails pour les invités.
 
 * US 2.7 - Partager des invitations à l'évènement
 > En tant qu'utilisateur et administrateur de l'évènement, je veux pouvoir envoyer des invitations à d'autres utilisateurs afin qu'ils puissent rejoindre mon évènement.
