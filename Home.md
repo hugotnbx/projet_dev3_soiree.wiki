@@ -30,6 +30,6 @@ L'application vise à simplifier l'organisation d'événements privés face aux 
 * [Gestionnaire de tâches](https://github.com/users/hugotnbx/projects/2)
 * [Gestionnaire de temps](https://url_to_fill)
 * [Fichier de suivi](https://ephec.sharepoint.com/:x:/r/sites/DevIII-tudiants2024-G03-Soires/Documents%20partages/J03%20-%20Soir%C3%A9es/G03_2T-Web-2024_Suivi-coaching.xlsx?d=wfe39bbf634ac45c8bed9746192b51776&csf=1&web=1&e=J59zDV)
-* [Documentation de l'API](https://url_to_fill)
+* [Documentation de l'API](http://54.37.10.151:64000/api)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ...
