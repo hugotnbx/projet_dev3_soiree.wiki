@@ -21,7 +21,7 @@ Elle doit contenir dans cet ordre :
 
 Nom               | Pseudo Github  | US personnelle décrite 
 ------------------| -------------  | ----------
-Alexandre Brugger | Aleex8         | [Lien US]
+Alexandre Brugger | Aleex8         | [Lien US](https://ephec.sharepoint.com/:v:/r/sites/DevIII-tudiants2024-G03-Soires/Documents%20partages/J03%20-%20Soir%C3%A9es/Vid%C3%A9os%20US%20perso/US2.16%20-%20Alexandre%20Brugger.mov?csf=1&web=1&e=o20vEX)
 Eliott Habanski   | eliotthbn      | [Lien US](https://ephec.sharepoint.com/:v:/r/sites/DevIII-tudiants2024-G03-Soires/Documents%20partages/J03%20-%20Soir%C3%A9es/Vid%C3%A9os%20US%20perso/US-2.14%20R%C3%B4le%20des%20participants.mp4?csf=1&web=1&e=328x3X)
 Hugo Neut         | hneut202216    | [Lien US](https://ephec.sharepoint.com/:v:/r/sites/DevIII-tudiants2024-G03-Soires/Documents%20partages/J03%20-%20Soir%C3%A9es/Vid%C3%A9os%20US%20perso/Rejoindre-%C3%A9v%C3%A9nement.mp4?csf=1&web=1&e=fbYLnc)
 Hugo Troonbeeckx  | hugotnbx       | [Lien US](https://ephec.sharepoint.com/:v:/r/sites/DevIII-tudiants2024-G03-Soires/Documents%20partages/J03%20-%20Soir%C3%A9es/Vid%C3%A9os%20US%20perso/vid%C3%A9o_US_2.8.mp4?csf=1&web=1&e=OMpswH)
