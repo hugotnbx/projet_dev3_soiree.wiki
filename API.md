@@ -19,7 +19,7 @@
 
 ## 2. Documentation de l'API
 
-[Documentation de l'API](http://54.37.10.151:64000/api)
+[Lien vers la documentation de l'API](http://54.37.10.151:64000/api)
 
 ## 3. Outils utilisés pour développer et tester l'API 
 
