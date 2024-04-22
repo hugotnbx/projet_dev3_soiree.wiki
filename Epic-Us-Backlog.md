@@ -15,27 +15,27 @@
 
 # 2. EPICs
 
-## EPIC 1 - Gestion du menu profil [Alexandre]
+## EPIC 1 - Gestion du menu profil
 
 L'objectif principal de toutes ces fonctionnalités de cet EPIC est de donner la possibilité à l'utilisateur de gérer ses données personnelles de manière simple et efficace. Cela permettra à l'utilisateur d'avoir une vue d'ensemble claire de ses données personnelles et une gestion facile de celles-ci.
 
-## EPIC 2 - Gestion des évènements [Hugo T, Weili]
+## EPIC 2 - Gestion des évènements
 
 Cet Epic comprend des fonctionnalités permettant aux utilisateurs la création, la modification et la gestion d'évènements. L'administrateur d'un évènement doit aussi pouvoir inviter d'autre utilisateurs pour lesquels les informations générales relatives à l'évènement doivent être facilement accessibles. 
 
-##  EPIC 3 - Social [Robin]
+##  EPIC 3 - Social
 
 L'objectif principal de cet Epic est la gestion du social sur l'application, la gestion des amis, il permet aux utilisateurs de se chercher et de se trouver entre eux ainsi que de discuter. Il comprend aussi la gestion des notifications. 
 
-##  EPIC 4 - Gestion de contributions [Hugo N]
+##  EPIC 4 - Gestion de contributions
 
 L'objectif principal de cette Epic est de pouvoir intéragir avec tout les invités pour organiser au mieux l'évènement pour éviter des conflits entre tous et éviter des surplus de nourriture ou une insuffisance. (gestion de toute les contributions).
 
-##  EPIC 5 - API [Eliott]
+##  EPIC 5 - API 
 
 L’ajout d’API offre un confort supplémentaire aux utilisateurs grâce à des applications externes. Nous souhaitons offrir des fonctionnalités avancées qui permettent de compléter l’expérience qu’offre notre application en la rendant plus ludique.
 
-## EPIC 6 - Sécurité [Eliott]
+## EPIC 6 - Sécurité
 
 Garantir la sécurité et l'intégrité de l'application en mettant en place des mesures robustes pour prévenir les attaques, assurer l'authentification sécurisée des utilisateurs et permettre un signalement efficace des problèmes.
 
