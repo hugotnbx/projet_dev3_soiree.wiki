@@ -18,11 +18,13 @@
  
 ## 1.1 Présentation du client 
 
-Guilhem Brancart est notre client pour ce projet. Il est étudiant en 3e année de Marketing à l'EPHEC. C'est une jeune homme de 21 ans entreprenant qui consacre beaucoup de temps dans une entreprise dont le but est d'informer la jeunesse belge afin de pouvoir voter de manière informé.
+Guilhem Brancart est étudiant en 3ème année de Bachelier en Marketing à l'EPHEC. C'est un jeune homme de 21 ans, entreprenant et dévoué à une entreprise qui a pour objectif d'informer la jeunesse belge afin qu'elle puisse voter de manière informée.
 
 ## 1.2 Contacts avec le client
 
 ### 1.2.1 Organisation des interactions avec le client
+
+Notre client étant toujours étudiant et engagé dans un programme erasmus en dehors du pays, il est assez compliqué d'interagir et d'organiser des réunions régulières avec celui-ci. Etant donné son indisponibilité, nous avons fait en sorte de nous organiser avec notre client pour qu'il puisse se libérer une fois par mois pour lui montrer les avancements du projet.
 
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
  
