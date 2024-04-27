@@ -18,7 +18,7 @@
  
 ## 1.1 Présentation du client 
 
-Guilhem Brancart est notre client pour ce projet. Il est étudiant en 3e année de Marketing à l'EPHEC. C'est une jeune homme de 21 ans entreprenant qui consacre beaucoup de temps dans une entreprise dont le but est d'informer la jeunesse belge afin de pouvoir voter de manière infromé.
+Guilhem Brancart est notre client pour ce projet. Il est étudiant en 3e année de Marketing à l'EPHEC. C'est une jeune homme de 21 ans entreprenant qui consacre beaucoup de temps dans une entreprise dont le but est d'informer la jeunesse belge afin de pouvoir voter de manière informé.
 
 ## 1.2 Contacts avec le client
 
@@ -31,9 +31,9 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|  13/02/2024  | But principal de l'application, sécurisation des profils et des demandes d'invations, organisation visuelle et fonctionnelle de l'application, conditions pour rentrer dans un évènement et modifcation de ces conditions une fois rentré dans l'évènement (ex : être bob pour une soirée ou non, la nourriture et les boisson que lesinvités apportent, ...), fonctionnalités avancées (ex : galerie photo de chaque évènement)  |  Positif, le client a confiance en nous.  |
-|              |                       |                    |
-
+|  13/02/2024  | But principal de l'application, sécurisation des profils et des demandes d'invitations, organisation visuelle et fonctionnelle de l'application, conditions pour rentrer dans un évènement et modification de ces conditions une fois rentré dans l'évènement (ex : être bob pour une soirée ou non, la nourriture et les boisson que les invités apportent, ...), fonctionnalités avancées (ex : galerie photo de chaque évènement).  |  Positif, le client a confiance en nous.  |
+|  15/03/2024  | Présentation des maquettes et de la vision globale imaginés par l'équipe pour les différentes pages de l'application. Validation des fonctionnalités à développés par page. | Notre équipe de développement et le client sommes sur la même longueur d'onde concernant les premières fonctionnalités à implémenter. Le client apprécie et valide les maquettes qui ont été réalisés, tout en demandant quelques retouches. |               
+|  24/04/2024  | Présentation des fonctionnalités de base de l'application qui ont été implémentés. Recherches des potentielles pistes d'améliorations, ainsi que des nouvelles fonctionnalités à implémenter. | Le client est satisfait des fonctionnalités qui ont déjà été mise en place, ainsi que du rendu de la UI. Le client souhaiterait mettre en place un deuxième système d'inscription plus rapide via le compte Google de l'utilisateur. | 
 
 
 # 2. Description du Projet
