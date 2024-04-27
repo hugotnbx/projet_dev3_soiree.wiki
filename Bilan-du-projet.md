@@ -23,6 +23,10 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Etudiant 4
 
+## Etudiant 5
+
+## Etudiant 6
+
 # 3. Bilan de la Collaboration
 
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
@@ -37,18 +41,18 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 |  Etudiant 4 |
-|---------------|------------|------------|------------|------------|
-| Formation     |      xxh   |            |            |            |
-| Analyse US    |      xxh   |            |            |            |
-| Réunion       |      xxh   |            |            |            |
-| Backend       |      xxh   |            |            |            |
-| Backend DB    |      xxh   |            |            |            |
-| Backend API   |      ...   | ...        |            |            |
-| Frontend      |            |            |            |            |
-| Rédaction wiki|            |            |            |            |
-| ...           |            |            |            |            |
-| **Total**     |   **xxxh** |**xxxh**    |            |            |
+| Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 | Etudiant 4 | Etudiant 5 | Etudiant 6 |
+|---------------|------------|------------|------------|------------|------------|------------|
+| Formation     |      xxh   |            |            |            |            |            |
+| Analyse US    |      xxh   |            |            |            |            |            |
+| Réunion       |      xxh   |            |            |            |            |            |
+| Backend       |      xxh   |            |            |            |            |            |
+| Backend DB    |      xxh   |            |            |            |            |            |
+| Backend API   |      ...   | ...        |            |            |            |            |
+| Frontend      |            |            |            |            |            |            |
+| Rédaction wiki|            |            |            |            |            |            |
+| ...           |            |            |            |            |            |            |
+| **Total**     |   **xxxh** |**xxxh**    |            |            |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
