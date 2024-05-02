@@ -44,14 +44,15 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 
 # 1. Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+Concernant l'organisation du groupe, nous avons essayé de faire au minimum 2 réunions par semaine, 1 en présentiel et 1 en distancielle. Les réunions en présentiels prennent place quelques heures avant le coaching pour que chacun puisse présenter aux autres membres du groupe le travail qu'il a accompli sur la semaine. Les réunions en distancielles se font elles 1 ou 2 jours après le coaching pour discuter et planifier quel membre du groupe va s'occuper de quelles tâches sur la semaine à venir. 
+
+Nous faisons en sorte de répondre rapidement et de faire des appels supplémentaires si l'un des membres du groupe rencontre un problème lors du développement de sa tâche. 
 
 # 2. Ambiance dans le groupe
 
 _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
 
 # 3. Outils utilisés
-
 
 ## 3.1 Gestionnaire de tâches
 
@@ -65,16 +66,22 @@ Nous n'avons pas utilisé des gestionnaire de temps dans le cadre de ce projet. 
 
 ## 3.3 Outils de communication et de partage
 
-Afin de communiquer et de partager des ressources de manière fluide et rapide, nous avons décidé d'utiliser un serveur Discord. C'est un service de communication pratique car ...
+Afin de communiquer et de partager des ressources de manière fluide et rapide, nous avons décidé d'utiliser un serveur Discord. C'est un service de communication pratique car utilisant un serveur, nous avons créé plusieurs canaux différents pour répartir les différentes sources d'informations. Un canal est dédié aux communications pures et dures entre les membres du groupe tandis qu'un autre est utilisé pour partager les ressources qui ont été trouvé et qui peuvent aider un autre membre.
 
 ## 3.4 Outils de développement
 
-_[IDE, extensions, test, etc...]_
+IDE : Visual Studio Code
+
+Extensions : 
+- Thunder Client -> permet de tester les requêtes vers l'API
+
+Tests : 
+- Jasmine -> framework qui permet de créer des tests
+- Karma -> permet de run les tests
 
 ## 3.5 Autres outils
 
 _[Quels autres outils ont été utilisés?  Pourquoi?]_
-
 
 # 4. Qualité du code
 
