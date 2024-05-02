@@ -27,8 +27,6 @@ Guilhem Brancart est étudiant en 3ème année de Bachelier en Marketing à l'EP
 Notre client étant toujours étudiant et engagé dans un programme erasmus en dehors du pays, il est assez compliqué d'interagir et d'organiser des réunions régulières avec celui-ci. Etant donné son indisponibilité, nous avons fait en sorte de nous organiser avec notre client pour qu'il puisse se libérer une fois par mois pour lui montrer les avancements du projet.
 
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
- 
-_[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
 
 | Date         | Eléments discutés     | Feedback du client |
@@ -44,11 +42,18 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 ## 2.2. Description du besoin 
 
-En ce moment, lorsqu'une personne organise un évènement, il utilise un réseau social afin de créer un groupe d'amis et toute l'organisation se fait dans la messagerie de ce groupe d'amis. L'organisateur peut y faire des sondages afin d'organiser la soirée mais à part envoyer des messages et faire des sondage il ne peut rien faire d'autres. De plus envoyer des messages pour chaque partie de l'organisation de l'évènement (tel que organiser les nombre de gens qui viennent, la nourriture et les boissons que chacun amène, savoir qui vient à quelle heure, etc) devient très longs et très fatiguant pour l'organisateur, sachant qu'il a du travail et une vie à côté. Notre client, ayant organisé plusieurs soirées, nous demande de créer une application qui faciliterait l'organisation de futurs évènements et lui économisera beaucoup de temps et d'énergie.
+A l'heure actuelle, la plupart des personnes qui veulent organiser un événement créer un groupe avec tout les invités sur un réseau social. Toute l'organisation est ensuite réalisée dans ce groupe entre les différents participants. Le problème de cette démarche réside dans le fait que l'organisateur de l'événement n'a pas de droits supplémentaires par rapport aux autres participant dans le groupe. N'importe qui peut donc changer les informations relatives à l'événement. 
+
+L'organisateur est également limité par les fonctionnalités proposées par un simple chat de groupe. Il peut seulement envoyer des messages contenant les informations de l'événement et faire des sondages. Le but pour l'organisateur serait de se faciliter la vie en créant une application qui lui permettrait de créer facilement un événement et qui proposerait différentes fonctionnalités pour lui permettre de facilement gérer toutes les facettes de son événement via l'application.
+
+Pour les participants, l'application serait utile pour obtenir les informations relatives à un événement plus simplement et rapidement. C'est également simplement un espace pratique pour l'utilisateur pour visualiser tous les événements auxquels il participe.
+
 
 ## 2.3. Solution imaginée avec le client 
 
 L'objectif du projet, étant de faciliter l'organisation d'évènements pour notre client, nous ferons cela en créant une application qui permettra de gérer les évènements, le nombre d'invités ainsi que leur rôle dans l'évènement et ce qu'ils apportent à l'évènement. Une vision de l'application est montré à l'aide de maquettes développées au point 2b.
+
+Nous avons, en collaboration avec le client, imaginés une application qui permettrait de répondre à tous les besoins identifiés. La page principal qui est chargée lorsque l'utilisateur ouvre l'application contiendra tous les événements auxquels l'utilisateur participe.
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
 
