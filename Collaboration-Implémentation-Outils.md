@@ -55,11 +55,17 @@ _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comme
 
 ## 3.1 Gestionnaire de tâches
 
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
+Pour ce projet, nous avons avions à la base décidé le site web "Trello", mais nous avons changé en cours de route pour utiliser Github Project. Trello ne nous convenait pas car certains d'entre nous avaient du mal à utiliser correctement le programme et la plupart des membres du groupe ne pensaient tous simplement pas à aller consulter le gestionnaire de tâches. 
+
+Réalisant que Trello ne nous convenait pas, nous avons décidé de choisir l'option qui nous permettrait de ne pas oublier d'aller consulter ce gestionnaire de tâches. Nous avons donc créé un Github Project (de type Kanban) lié au repository Github du projet. Nous y avons gardé les mêmes colonnes que nous avions déjà dans le Trello. Nous avons ensuite trié les User Stories, tâches techniques et autres tâches par EPIC, membre du groupe, priorité, et par nombre d'heures estimées et réalisés. 
 
 ## 3.2 Gestionnaire de temps
 
+Nous n'avons pas utilisé des gestionnaire de temps dans le cadre de ce projet. Bien qu'étant un outil rapide à mettre en place, nous avons sous-estimé son importance et nous sommes rendus compte trop tard de son utilité pour optimiser notre organisation et notre productivité.
+
 ## 3.3 Outils de communication et de partage
+
+Afin de communiquer et de partager des ressources de manière fluide et rapide, nous avons décidé d'utiliser un serveur Discord. C'est un service de communication pratique car ...
 
 ## 3.4 Outils de développement
 
