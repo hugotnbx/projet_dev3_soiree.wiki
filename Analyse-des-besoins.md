@@ -51,31 +51,34 @@ Pour les participants, l'application serait utile pour obtenir les informations 
 
 ## 2.3. Solution imaginée avec le client 
 
-L'objectif du projet, étant de faciliter l'organisation d'évènements pour notre client, nous ferons cela en créant une application qui permettra de gérer les évènements, le nombre d'invités ainsi que leur rôle dans l'évènement et ce qu'ils apportent à l'évènement. Une vision de l'application est montré à l'aide de maquettes développées au point 2b.
+Nous avons, en collaboration avec le client, imaginés une application qui permettrait de répondre à tous les besoins identifiés. La page principal qui est chargée lorsque l'utilisateur ouvre l'application contiendra tous les événements auxquels l'utilisateur participe. L'utilisateur pourra créer un événement via une autre page et y indiquer ses informations relatives tels que le nom, la date, le lieu, le nombre de lits disponibles et les contributions. 
 
-Nous avons, en collaboration avec le client, imaginés une application qui permettrait de répondre à tous les besoins identifiés. La page principal qui est chargée lorsque l'utilisateur ouvre l'application contiendra tous les événements auxquels l'utilisateur participe.
+Depuis la page principal, l'utilisateur pourra cliquer sur un des événements auxquels il participe pour consulter ses informations. Si l'utilisateur est l'organisateur de l'événement, il pourra également depuis cette page modifier les informations et/ou partager des invitations à l'événement. Il sera également possible de consulter une listes des invités ainsi que leurs status en dessous des informations générales de l'événement. En cliquant sur un profil, l'utilisateur accédera à une autre page reprenant les informations du profil. 
+
+Lorsqu'un utilisateur cliquera sur une invitation lui ayant été envoyé par l'organisateur de l'événement, il sera redirigé sur une page de l'application où il devra spécifier si il souhaite être "Bob", si il souhaite occuper un lit, et quels contributions il souhaite apporter pour l'événement. 
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
 
-Notre projet est utile pour notre client car l'application permettra de gérer l'organisation d'évènements, et pourrai ainsi faciliter l'organisation des évènement futurs de notre client et lui économisera du temps et de l'énergie, ce qui lui donnera plus de temps pour ses autres projets.
+Participant lui-même régulièrement à tout type d'événement, notre client pourra utiliser cette application afin de regrouper tous les événements auxquels il participe en un même endroit et pourra l'aider à gérer ses événements dans sa vie quotidienne. 
 
 ## 2.5. Contraintes 
 
-L'unique demande de notre client est de créer une application mobile qui, pour l'instant, serait destinées aux utilisateurs belges.
+Le client n'a pas posé beaucoup de contraintes. Celui-ci désire cependant que son projet sois réalisé sous forme d'application mobile et non sous forme de site web. Il souhaite également que, pour commencer, l'application soit destinée aux utilisateurs belges. 
 
 ## 2.6. Alternatives existantes
 
-Le point fort de notre application est qu'aucune autre application permettant de gérer des évènements n'existe. Beaucoup d'applications aidant à gérer des parties spécifiques d'évènement (comme gérer l'argent que tout le monde a dépensé dans un évènement à l'aide de Triccount) existent mais aucune ne gère tous les aspects d'un évènement en même temps. L'objectif de notre application est de gérer tous les aspects principaux d'un évènement.
+L'élément intéressant qu'apporte cette application est quel est assez unique dans ce qu'elle propose. Il existe d'autres services qui proposent des fonctionnalités similaires, mais il faudrait combiner l'utilisation de plusieurs applications différentes pour obtenir un résultat similaire à ce que cette application propose. 
+
+Il y a donc une vraie valeur ajoutée pour l'utilisateur grâce à cette application. Cela lui permet de regrouper toutes les fonctionnalités qui lui permettent la gestion d'événements sur une et une seule interface à la place d'utiliser une application par fonctionnalité. 
 
 ## 2.7. Objectifs long terme de ce projet 
 
 _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
 
-L'objectif de notre client est de pouvoir lancé cette application sur toutes les plateformes Européennes afin que tous les utilisateurs européens puisse bénéficier de notre application.
+L'objectif du client est de déployer cette application sur le Play Store et sur l'App store. L'application sera dans un premier temps seulement disponible en Belgique. Elle sera potentiellement adaptée plus tard pour être utilisable en France ou encore plus largement en Europe. 
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
-_[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_ 
+Le design de l'application est simple et épuré. Seules les informations nécessaires sont affichées à l'écran afin de faire en sorte de ne pas surcharger l'utilisateur. Les mêmes patterns ont été appliqués aux différents pages de l'application, afin d'assurer une certaine cohérence pour l'utilisateur lors de sa navigation dans l'application.
 
-Le design de notre application est un design simple et épuré. Sachant que notre client a produit un logo de couleurs jaune et blacnhes pour cette application, nous le suivrons en produisant un design dans ces mêmes couleurs. 
-
+Les palettes de couleur, les polices, ainsi que les logos de l'application ont été repris du business plan que le client avait déjà réalisé. Ces 3 éléments sont donc des choix et des contraintes imposés par le client.
