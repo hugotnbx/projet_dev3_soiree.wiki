@@ -12,21 +12,33 @@
 ## 1. Choix du serveur d'hébergement
 Backend:
 
-lors du déploiement de notre projet nous avons utiliser pour le backend en Nestjs un vps , il va permettre de deployer le backend en ayant un controle total sur le deploiement , pour ceci nous avons utiliser docker qui va permettre de cree un container pour nest js et mysql ,
+lors du déploiement de notre projet nous avons utiliser pour le backend en Nestjs un vps , il va permettre de deployer le backend en ayant un controle total sur le deploiement , pour ceci nous avons utiliser docker qui va permettre de cree un container pour nest js et mysql.
+
+Utilisation de docker est un moyen facile pour exécuter tout un service avec le moins de ressource possible , de plus notre compétence grâce au cours d'Administration nous permet d'exploiter docker avec une grande  
 
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
 ## 2. Choix du serveur d'hébergement
 Frontend :
 
-Pour Ionic il faut généré un APK pour que les utilisateurs puissent l'utiliser sous le format mobile. Grace a Ionic il est facile d'en généré un grâce a la commande "ionic cap add android/ios". Cette commande permet de crée l'application sous le format souhaité. Par après il faut ouvrir l'application Andoid Studio ou Xcode en fonction de ios ou android. Grâce a ces application il est possible de générer un APK en cliquant sur génération de APK.
+Le Frontend sera une application mobile , ce qui veut dire que le déploiement de l'application peut se faire sur deux systèmes d'exploitation mobile qui sont Android et IOS. Android a été créé par google est donc utilisable sur tout les téléphone excepté la marque Apple qui eux utilisent IOS. 
 
-Il faut avoir un APK car notre programme informatique sera une application mobile et la seul solution est d'avoir un APK.
+Pour Android le déploiement est plus facile et moins couteux . Pour le déployer il y a deux moyen , nous pouvons utiliser un APK ou ABB.
 
+Tout d'abord nous allons sur notre application ionic pour générer l'application sous le format android , il faut donc utiliser la commande "npx cap add android" pour la généré et après ouvrir android studio avec la commande "npx cap open android" , android studio va nous permettre de générer un APK ou AAB selon le souhait.(Depuis août 2021 les AAB sont obligatoire)
+
+APK signifie "Android Package Kit". C'est l'anciens moyen de déployer une application. chaque application avant l'apparition de AAB était un APK un format compressé pour les application mobile , n'était pas si optimal car téléchargeait toutes version et non l'essentiels pour le téléphone utiliser. Pax exemple si on télécharge un APK il va y avoir une version de l'app sous le format Samsung , Huwei , anglais , français. C'est un peu de trop et donc pas optimal. C'est donc pour ca que AAB est apparu pour que l'application ne soit téléchargé seulement sous le format du téléphone utilisé.
+
+
+Après la génération de l'AAB qui est le meilleur , il faut créé un compte développeur sur google pour accéder a google play console , ce compte a un coûts de 25 dollars a vie. après avoir complété tout les informations nécessaire nous pouvons déployer l'application grâce a l'interface de google play console. De plus Grâce a google play console 
+
+Nous n'allons pas déployer lapplication sur IOS car le coûts de l'applications est de plus de 100 euro par mois.
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
 ## 3. Technique de déploiement
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur. Quand le code est-il déployé/mis à jour? Quelles sont les étapes? Les outils utilisés? Avez-vous mis de l'automatisation en place? ]
+
+
 
 ## 4. Automatisation (CI/CD)
 Comme automatisation nous avons choisi un outils open source très utiliser qui s'appel PM2 . PM2 est un outil de gestion de processus Nodejs (compatible avec Nestjs) utilisé pour déployer et gérer des applications en production. Il simplifie la gestion des processus en fournissant des commandes pour démarrer, arrêter, redémarrer et surveiller les applications Nodejs. PM2 possèdes des fonctionnalités avancées telles que l'équilibrage de charge, le redémarrage automatique en cas d'échec, la surveillance des performances et la gestion des journaux.
