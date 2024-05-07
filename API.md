@@ -69,6 +69,6 @@ Les codes d'erreurs mis en place sont les suivants :
 
 ## 3. Outils utilisés pour développer et tester l'API 
 
-Pour développer l'api nous avons tout d'abord utiliser mysql grâce a docker compose et par après le lier a nestjs pour que dans nestjs nous puissons décrire et établir toutes les tables et type de requête.
+Pour le développement de l'API, nous avons commencé par utiliser MySQL via Docker Compose. Cela nous a permis de créer et de gérer facilement notre base de données dans un environnement isolé. Ensuite, nous avons lié MySQL à Nest JS, qui est le framework que nous avons utilisé pour le backend de l'application. Grâce à cette liaison, nous avons pu définir et configurer efficacement toutes les tables de la base de données ainsi que les différents types de requêtes nécessaires pour interagir avec ces tables.
 
-Pour tester l'API nous avons utiliser "Thunder Client", une extension VSCode , elle permet de tester chaque type de requête que ce soit get,post,put ou delete. 
+Pour ce qui est des tests de l'API, nous avons utilisé "Thunder Client", qui est une extension disponible dans Visual Studio Code. Cette extension nous permet de tester tous les types de requêtes HTTP avec les paramètres souhaités, que ce soit des requêtes GET, POST, PUT ou DELETE. Cela nous a permis de valider le fonctionnement de chaque endpoint de l'API et de nous assurer que les différentes fonctionnalités sont correctement implémentées.
