@@ -38,6 +38,17 @@ Nous n'allons pas déployer l'application sur IOS car le coûts de l'application
 
 ## 3. Technique de déploiement
 
+### Shéma
+
+<img width="514" alt="image" src="https://github.com/hugotnbx/projet_dev3_soiree/assets/147071100/f98e3667-13cd-44fe-b6d2-25a003ea97df">
+
+### Mise a jour
+
+les mise a jours se font lorsque les fonctionnalité ajouter son suffisante et accepter par le client. 
+Pour les mise a jours en backend nous utilisons PM2 qui permet de déployer facilement.
+en Frontend nous n'avons aucun moyen d'automatisation hors mis le fait que google play console le fait  
+
+
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur. Quand le code est-il déployé/mis à jour? Quelles sont les étapes? Les outils utilisés? Avez-vous mis de l'automatisation en place? ]
 
 
