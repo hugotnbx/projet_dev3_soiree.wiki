@@ -21,23 +21,24 @@ Utilisation de docker est un moyen facile pour exécuter tout un service avec le
 ## 2. Choix du serveur d'hébergement
 Frontend :
 
-Le Frontend sera une application mobile , ce qui veut dire que le déploiement de l'application peut se faire sur deux systèmes d'exploitation mobile qui sont Android et IOS. Android a été créé par google est donc utilisable sur tout les téléphone excepté la marque Apple qui eux utilisent IOS. 
+Le Frontend sera une application mobile , ce qui veut dire que le déploiement de l'application peut se faire sur deux systèmes d'exploitation mobile qui sont Android et IOS. Android a été créé par google est donc utilisable sur tout les mobile excepté la marque Apple qui eux utilisent IOS. 
 
 Pour Android le déploiement est plus facile et moins couteux . Pour le déployer il y a deux moyen , nous pouvons utiliser un APK ou ABB.
 
-Tout d'abord nous allons sur notre application ionic pour générer l'application sous le format android , il faut donc utiliser la commande "npx cap add android" pour la généré et après ouvrir android studio avec la commande "npx cap open android" , android studio va nous permettre de générer un APK ou AAB selon le souhait.(Depuis août 2021 les AAB sont obligatoire)
+Tout d'abord nous allons sur notre application Ionic pour générer l'application sous le format Android , il faut donc utiliser la commande "npx cap add android" pour la généré et après ouvrir le projet sur Android Studio avec la commande "npx cap open android" , Android Studio va nous permettre de générer un APK ou AAB selon le souhait.(Depuis août 2021 les AAB sont obligatoire)
 
-APK signifie "Android Package Kit". C'est l'anciens moyen de déployer une application. chaque application avant l'apparition de AAB était un APK un format compressé pour les application mobile , n'était pas si optimal car téléchargeait toutes version et non l'essentiels pour le téléphone utiliser. Pax exemple si on télécharge un APK il va y avoir une version de l'app sous le format Samsung , Huwei , anglais , français. C'est un peu de trop et donc pas optimal. C'est donc pour ca que AAB est apparu pour que l'application ne soit téléchargé seulement sous le format du téléphone utilisé.
+APK est l'anciens moyen de déployer une application. chaque application avant l'apparition de AAB était un APK un format compressé pour les application mobile , n'était pas si optimal car téléchargeait toutes version et non l'essentiels pour le téléphone utiliser. Pax exemple si on télécharge un APK il va y avoir une version de l'app sous le format Samsung , Huwei , anglais , français. C'est un peu de trop et donc pas optimal. C'est donc pour ca que AAB est apparu pour que l'application ne soit téléchargé seulement sous le format du téléphone utilisé.
 
 
-Après la génération de l'AAB qui est le meilleur , il faut créé un compte développeur sur google pour accéder a google play console , ce compte a un coûts de 25 dollars a vie. après avoir complété tout les informations nécessaire nous pouvons déployer l'application grâce a l'interface de google play console. De plus Grâce a google play console 
+Après la génération de l'AAB qui est le meilleur , il faut créé un compte développeur sur google pour accéder a google play console , ce compte a un coûts de 25 dollars a vie. Après avoir complété tout les informations nécessaire nous pouvons déployer l'application grâce a l'interface de google play console. De plus Grâce a google play console nous pouvons vérifier les performance de l'application durant son déploiement , nous ferons un déploiement en interne pour l'instant (un déploiement plus concert sera d'application dans les semaines a venir en fonction des fonctions et test établis).
 
-Nous n'allons pas déployer lapplication sur IOS car le coûts de l'applications est de plus de 100 euro par mois.
+Nous n'allons pas déployer l'application sur IOS car le coûts de l'applications est de plus de 100 euro par mois.
+
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
 ## 3. Technique de déploiement
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur. Quand le code est-il déployé/mis à jour? Quelles sont les étapes? Les outils utilisés? Avez-vous mis de l'automatisation en place? ]
 
+[Schéma + explication de la méthodologie de déploiement du code sur le serveur. Quand le code est-il déployé/mis à jour? Quelles sont les étapes? Les outils utilisés? Avez-vous mis de l'automatisation en place? ]
 
 
 ## 4. Automatisation (CI/CD)
