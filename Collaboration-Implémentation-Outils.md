@@ -79,10 +79,6 @@ Tests :
 - Jasmine -> framework qui permet de créer des tests
 - Karma -> permet de run les tests
 
-## 3.5 Autres outils
-
-_[Quels autres outils ont été utilisés?  Pourquoi?]_
-
 # 4. Qualité du code
 
 _[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
