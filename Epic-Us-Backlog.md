@@ -61,7 +61,7 @@ Garantir la sécurité et l'intégrité de l'application en mettant en place des
 > En tant qu'utilisateur, je veux pouvoir supprimer mon profil afin d'enlever mes données personnelles.
 
 * US 1.4 - Page profil d'un utilisateur
-> En tant qu'utilisateur, je veux pouvoir accéder à ma propre page de profil avec mes informations personnelles.
+> En tant qu'utilisateur, je veux pouvoir accéder à ma propre page de profil afin d'accéder à mes informations personnelles.
 
 * US 1.5 - Changer de compte facilement
 > En tant qu'utilisateur, je veux pouvoir changer de compte afin d'accéder à mon compte sur d'autres objets connectés.
