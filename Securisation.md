@@ -37,9 +37,6 @@ ASPECTS LEGAUX
 
 ## 1.2 Risques
 
-Menaces
-
-
 | Menace                           | Probabilité | Impact | Estimation du risque | Contre-mesure                                           |
 |----------------------------------|-------------|--------|----------------------|---------------------------------------------------------|                                   
 | Faille cryptographique           | Haute       | Moyen  | Elevé                | Mise à jour et sécurisation avec HTTPS                 |
