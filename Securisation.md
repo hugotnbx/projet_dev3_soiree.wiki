@@ -137,7 +137,7 @@ Pour parer cette éventualité il est important de :
 
 Nous avons décider de tester nos mesures de sécurité en faisant faire un test de pénétration par un membre du groupe qui n'a pas participé/moins participé à la partie sécurisation afin de rendre le test plus objectif(black box). Sur le long terme, on le testera chacun en ayant connaissance des risques afin de cibler et d'améliorer les mesures déjà mise en place (white box).
 
-#  4.Bilan et limites
+# 4. Bilan et limites
 
 Globalement nous avons fait attention aux bonnes pratiques de sécurité en programmation. Nous avons fait attention aux personnes n'aies seulement accès aux minimum de droits.  Comme dans tout projet, une application ne sera jamais sécurisée à 100%, il y'aura toujours des failles humaines. Cependant en tant que développeurs,  nous veillerons à ce qu'Iziplan soit au sécurisé au maximum et nous investirons dans la sécurité sur le long terme en réagissant au plus vite.
 
