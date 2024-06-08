@@ -41,18 +41,18 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 | Etudiant 4 | Etudiant 5 | Etudiant 6 |
-|---------------|------------|------------|------------|------------|------------|------------|
-| Formation     |      xxh   |            |            |            |            |            |
-| Analyse US    |      xxh   |            |            |            |            |            |
-| Réunion       |      xxh   |            |            |            |            |            |
-| Backend       |      xxh   |            |            |            |            |            |
-| Backend DB    |      xxh   |            |            |            |            |            |
-| Backend API   |      ...   | ...        |            |            |            |            |
-| Frontend      |            |            |            |            |            |            |
-| Rédaction wiki|            |            |            |            |            |            |
-| ...           |            |            |            |            |            |            |
-| **Total**     |   **xxxh** |**xxxh**    |            |            |            |            |
+| Type de tâche   | Etudiant 1 | Etudiant 2 | Etudiant 3 | Etudiant 4 | Etudiant 5 | Etudiant 6 |
+|-----------------|------------|------------|------------|------------|------------|------------|
+| Formation       |      xxh   |            |            | 15         |            |            |
+| Analyse US      |      xxh   | 6          |            | 10         |            |            |
+| Réunion         |      xxh   | 8          |            | 20         |            |            |
+| Backend         |      xxh   | 4          |            | 42         |            |            |
+| Backend DB      |      xxh   | 0          |            | 8          |            |            |
+| Backend API     |            | 4          |            | 34         |            |            |
+| Frontend        |            | 32         |            | 80         |            |            |
+| Rédaction wiki  |            | 0          |            | 20         |            |            |
+| Powerpoint/vidéo|            | 3          |            | 0          |            |            |
+| **Total**       |   **xxxh** | **53**     |            | **187**       |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
