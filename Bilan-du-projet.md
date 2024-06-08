@@ -25,16 +25,16 @@ _[Y a-t-il eu des changements d'architecture durant le projet, pour quelles rais
 
 | Type de tâche   | Etudiant 1 | Etudiant 2 | Etudiant 3 | Etudiant 4 | Etudiant 5 | Etudiant 6 |
 |-----------------|------------|------------|------------|------------|------------|------------|
-| Formation       |      xxh   | 10         |            | 15         |            |            |
-| Analyse US      |      xxh   | 6          |            | 10         |            |            |
-| Réunion         |      xxh   | 8          |            | 20         |            |            |
-| Backend         |      xxh   | 6          |            | 42         |            |            |
-| Backend DB      |      xxh   | 2          |            | 8          |            |            |
-| Backend API     |            | 4          |            | 34         |            |            |
-| Frontend        |            | 32         |            | 80         |            |            |
-| Rédaction wiki  |            | 0          |            | 20         |            |            |
-| Powerpoint/vidéo|            | 3          |            | 0          |            |            |
-| **Total**       |   **xxxh** | **65**     |            | **187**    |            |            |
+| Formation       |      xxh   | 10         | 20         | 20         |            | 20         |
+| Analyse US      |      xxh   | 6          | 10         | 10         |            | 10         |
+| Réunion         |      xxh   | 8          | 20         | 20         |            | 20         |
+| Backend         |      xxh   | 6          |            | 50         |            | 65         |
+| Backend DB      |      xxh   | 2          |            | 10         |            | 5          |
+| Backend API     |            | 4          |            | 40         |            | 60         |
+| Frontend        |            | 32         |            | 80         |            | 60         |
+| Rédaction wiki  |            | 0          |            | 20         |            | 5          |
+| Powerpoint/vidéo|            | 3          |            | 0          |            | 0          |
+| **Total**       |   **xxxh** | **65**     |            | **200**    |            | **180**    |
 
 # Bilans individuels
 
