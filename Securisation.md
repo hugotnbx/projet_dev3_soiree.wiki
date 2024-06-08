@@ -23,17 +23,17 @@ ASPECTS LEGAUX
 
 ## 1.1 Biens à protéger : 
 
-Code intégrité
+- Code intégrité
 
-On doit veiller à la protection contre les modifications non autorisées du code. Sinon cela permettrait à certains utilisateurs non autorisés d’essayer des manipulations afin d’obtenir des privilèges plus élevés au sein de notre application.
+> On doit veiller à la protection contre les modifications non autorisées du code. Sinon cela permettrait à certains utilisateurs non autorisés d’essayer des manipulations afin d’obtenir des privilèges plus élevés au sein de notre application.
 
-DB confidentialité et intégrité
+- DB confidentialité et intégrité
 
-On peut parler de la protection des données sensibles et prévenir les modifications non autorisées sur ces dernières.
+> On peut parler de la protection des données sensibles et prévenir les modifications non autorisées sur ces dernières.
 
-Serveur disponibilité
+- Serveur disponibilité
 
-Dans un premier temps on va faire attention
+> Dans un premier temps on va faire attention
 
 ## 1.2 Risques
 
