@@ -50,7 +50,7 @@ Nous faisons en sorte de répondre rapidement et de faire des appels supplément
 
 # 2. Ambiance dans le groupe
 
-_[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
+On a eu des hauts et des bas. Ce qui était compliqué dans notre projet ne venait pas de la communication ni de l'organisation mais de la vision de chacun de la notion du travail (niveau quantité), du comment implémenter le projet. Comme tout le monde n'avait pas les mêmes facilités et familiarités avec l'apprentissage d'une nouvelle technologie, on avait parfois du mal à trouver un terrain d'entente pour que tout le monde avance au même stade. Globalement on a remédié à ce problème en s'entraidant et en compensant les difficultés de chacun. Au final on a bien aimé le projet, notre difficulté provenait plus du travail d'équipe mais concevoir était une riche expérience qu'on a adoré. 
 
 # 3. Outils utilisés
 
@@ -78,7 +78,3 @@ Extensions :
 Tests : 
 - Jasmine -> framework qui permet de créer des tests
 - Karma -> permet de run les tests
-
-# 4. Qualité du code
-
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
