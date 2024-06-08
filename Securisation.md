@@ -21,7 +21,7 @@ ASPECTS LEGAUX
 ```
 # 1. Analyse de la sécurité
 
-## 1.1 Biens à protéger : 
+## 1.1 Biens à protéger
 
 - Code intégrité
 
@@ -45,7 +45,7 @@ ASPECTS LEGAUX
 | Server Side Request Forgery      | Faible      | Elevé  | Moyen                | Mettre en place une DMZ, firewall                       |
 | Insecure Direct Object Reference | Moyenne      | Moyen  | Moyen                | Firewall, sécurisation API                              |            
 
-## Analyse des menaces et impact:
+## Analyse des menaces et impact
 
 ### Faille cryptographique
 
