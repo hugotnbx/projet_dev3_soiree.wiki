@@ -60,8 +60,8 @@ Garantir la sécurité et l'intégrité de l'application en mettant en place des
 * US 1.3 - Supprimer un profil
 > En tant qu'utilisateur, je veux pouvoir supprimer mon profil afin d'enlever mes données personnelles.
 
-* US 1.4 - infos supplémentaires (carte bancaire, photo, etc)
-> En tant qu'utilisateur, je veux pouvoir ajouter des informations en plus non-obligatoires afin d'ajouter plus d'inforamtion à propos de moi et de faciliter l'utiliser l'utilisation de mon application.
+* US 1.4 - Page profil d'un utilisateur
+> En tant qu'utilisateur, je veux pouvoir accéder à ma propre page de profil avec mes informations personnelles.
 
 * US 1.5 - Changer de compte facilement
 > En tant qu'utilisateur, je veux pouvoir changer de compte afin d'accéder à mon compte sur d'autres objets connectés.
