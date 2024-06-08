@@ -9,25 +9,7 @@ _[Y a-t-il des bugs résiduelles ou une dette technique ? Description des évent
 
 _[Y a-t-il eu des changements d'architecture durant le projet, pour quelles raisons ?]_
 
-# 2. Points forts du projet
-
-_[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
-
-## Global 
-
-## Etudiant 1
-
-## Etudiant 2
-
-## Etudiant 3
-
-## Etudiant 4
-
-## Etudiant 5
-
-## Etudiant 6
-
-# 3. Bilan de la Collaboration
+# 2. Bilan de la Collaboration
 
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
 
@@ -52,10 +34,7 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 | Frontend        |            | 32         |            | 80         |            |            |
 | Rédaction wiki  |            | 0          |            | 20         |            |            |
 | Powerpoint/vidéo|            | 3          |            | 0          |            |            |
-| **Total**       |   **xxxh** | **65**     |            | **187**       |            |            |
-
-_[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
-
+| **Total**       |   **xxxh** | **65**     |            | **187**    |            |            |
 
 # Bilans individuels
 
