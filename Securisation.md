@@ -138,4 +138,7 @@ Pour parer cette éventualité il est important de :
 
 # 3. Validation de la sécurité
 
+Nous avons décider de tester nos mesures de sécurité en faisant faire un test de pénétration par un membre du groupe qui n'a pas participé/moins participé à la partie sécurisation afin de rendre le test plus objectif(black box). Sur le long terme, on le testera chacun en ayant connaissance des risques afin de cibler et d'améliorer les mesures déjà mise en place (white box).
+
 #  4.Bilan et limites
+
