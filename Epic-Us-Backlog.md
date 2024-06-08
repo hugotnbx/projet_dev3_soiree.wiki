@@ -73,10 +73,10 @@ Garantir la sécurité et l'intégrité de l'application en mettant en place des
 > En tant qu'utilisateur, je veux pouvoir rechercher un autre utilisateur afin de le contacter.
 
 * US 1.8 - Connexion à un profil
-> En tant qu'utilisateur, je veux pouvoir me connecter à mon compte Iziplan.
+> En tant qu'utilisateur, je veux pouvoir me connecter à mon compte Iziplan afin de pouvoir accéder à l'application.
 
 * US 1.9 - Déconnexion d'un profil
-> En tant qu'utilisateur, je veux pouvoir me déconnecter de mon compte Iziplan.
+> En tant qu'utilisateur, je veux pouvoir me déconnecter de mon compte Iziplan afin de pouvoir revenir à la page connexion.
 
 * US 2.1 - Création d'un évènement
 > En tant qu'utilisateur, je veux pouvoir créer un évènement afin de m'organiser pour la gestion de celui-ci.
