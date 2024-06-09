@@ -21,25 +21,25 @@ INDIVIDUEL
 
 # 1. Présentation globale des tests
 
-Concernant notre méthodologie de test globale, nous avons tenté d'adopter une approche complète en utilisant une combinaison de différents types de tests, notamment les tests unitaires, les tests d'intégration et les tests end-to-end. Chaque type de test offre des avantages spécifiques pour garantir la qualité et la fiabilité de notre application. Voici les différents types de tests que nous avons réalisés, ainsi que les technologies utilisées pour chacun.
+Concernant notre méthodologie de test globale, nous avons tenté d'adopter une approche complète en effectuant une combinaison de différents types de tests, notamment les tests unitaires, les tests d'intégration et les tests end-to-end. Chaque type de test offre des avantages spécifiques pour garantir la qualité et la fiabilité de notre application. Voici les différents types de tests que nous avons réalisés, ainsi que les technologies utilisées pour chacun.
 
 ## Tests unitaires
 
 Outil de test : Jasmine, Karma
 
-Les tests unitaires sont réalisés pour chaque composant de notre application. Nous écrivons des tests pour vérifier le comportement des unités de code individuelles, comme les fonctions ou les méthodes de classe. Cela nous permet de nous assurer que chaque morceau de code fonctionne correctement de manière isolée, ce qui facilite le débogage et la maintenance à long terme.
+Les tests unitaires sont réalisés pour chaque component de notre application. Ces tests permettent de vérifier le comportement des unités de code individuelles, comme les fonctions ou les méthodes de classe. Cela nous permet de nous assurer que chaque morceau de code fonctionne correctement de manière isolée, ce qui facilite le débogage et la maintenance à long terme.
 
 ## Tests d'intégration
 
 Outil de test : Jasmine, TestBed
 
-Bien que moins nombreux que les tests unitaires, nous avons également réalisé des tests d'intégration pour certains composants clés de notre application. En utilisant Jasmine avec TestBed, nous évaluons comment les différentes parties de l'application interagissent entre elles. Cela nous permet de détecter et de résoudre les problèmes qui peuvent survenir lorsque plusieurs unités de code sont combinées, assurant ainsi la cohérence de l'ensemble du système.
+Les tests d'intégration nous permettent d'évaluer comment les différentes parties de l'application interagissent entre elles. Cela nous permet de détecter et de résoudre les problèmes qui peuvent survenir lorsque plusieurs unités de code sont combinées, assurant ainsi la cohérence de l'ensemble du système.
 
 ## Tests end-to-end
 
 Outil de test : Protractor, Selenium
 
-Les tests E2E sont réalisés pour simuler le comportement réel des utilisateurs sur l'application. En utilisant Protractor avec Selenium, nous automatisons les interactions avec l'interface utilisateur, comme la navigation entre les pages et la saisie de données. Cela nous permet de vérifier que l'application fonctionne correctement dans son ensemble, du point de vue de l'utilisateur final.
+Les tests end-to-end sont réalisés pour simuler le comportement réel des utilisateurs sur l'application. Ils permettent d'automatiser les interactions avec l'interface utilisateur, comme la navigation entre les pages et la saisie de données. Cela nous permet de vérifier que l'application fonctionne correctement dans son ensemble, du point de vue de l'utilisateur final.
 
 # 2. Tests effectués
 
@@ -76,13 +76,9 @@ Les tests end-to-end réalisés couvrent les différents aspects de l'applicatio
 
 [Lien vers le code des tests end-to-end](https://github.com/hugotnbx/projet_dev3_soiree/blob/main/mobile/src/protractor/spec.js)
 
-# 3. Rapport de test et interprétation
+# 3. Tests individuels (a priori pour US personnelles)
 
-
-
-# 4. Tests individuels (a priori pour US personnelles)
-
-## 4.1 Etudiant 1
+## 3.1 Etudiant 1
 
 Tests liés à l'affichage des anciens événements.
 
@@ -90,7 +86,7 @@ Nombre de tests : 4
 
 [Lien vers le code des tests](https://github.com/hugotnbx/projet_dev3_soiree/blob/main/mobile/src/app/tab5/tab5.page.spec.ts)
 
-## 4.2 Etudiant 2
+## 3.2 Etudiant 2
 
 Tests liés à la gestion des différents rôles utilisateurs.
 
@@ -98,7 +94,7 @@ Nombre de tests : 8
 
 [Lien vers le code des tests](https://github.com/hugotnbx/projet_dev3_soiree/blob/main/mobile/src/app/components/evenement/evenement.component.spec.ts)
 
-## 4.3 Etudiant 3
+## 3.3 Etudiant 3
 
 Tests liés à l'action d'un utilisateur de rejoindre un événement. 
 
@@ -106,7 +102,7 @@ Nombre de tests : 8
 
 [Lien vers le code des tests](https://github.com/hugotnbx/projet_dev3_soiree/blob/main/mobile/src/app/components/rejoindre-event/rejoindre-event.component.spec.ts)
 
-## 4.4 Etudiant 4
+## 3.4 Etudiant 4
 
 Tests liés à l'affichage des informations générales relatives à un événement.
 
@@ -114,7 +110,7 @@ Nombre de tests : 14
 
 [Lien vers le code des tests](https://github.com/hugotnbx/projet_dev3_soiree/blob/main/mobile/src/app/components/evenement/evenement.component.spec.ts)
 
-## 4.5 Etudiant 5
+## 3.5 Etudiant 5
 
 Tests liés à la modification d'un événement.
 
@@ -122,7 +118,7 @@ Nombre de tests : 11
 
 [Lien vers le code des tests](https://github.com/hugotnbx/projet_dev3_soiree/blob/main/mobile/src/app/components/update-event/update-event.component.spec.ts)
 
-## 4.6 Etudiant 6
+## 3.6 Etudiant 6
 
 Tests liés à la création d'un événement.
 
