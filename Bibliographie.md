@@ -28,6 +28,6 @@
 
 - Atlassian. (s. d.). Workflow GitFlow | Atlassian Git Tutorial. https://www.atlassian.com/fr/git/tutorials/comparing-workflows/gitflow-workflow#:~:text=Qu'est-ce%20que%20Gitflow,Vincent%20Driessen%20de%20chez%20nvie
 
-- Noel, J. (2024). Cours de Développement Informatique III. EPHEC.
+- Noël, J. (2024). Cours de Développement Informatique III. EPHEC.
 
 - Van Dormael, L. (2024). Cours de Gestion de projet. EPHEC.
