@@ -45,7 +45,24 @@ INDIVIDUEL
 
 ## 2.3 Tests end-to-end : Bilan 
 
-[Idem] 
+Outil de test : Protractor
+
+Nombre de tests : 41
+
+Les tests end-to-end réalisés couvrent les différents aspects de l'application pour s'assurer que les fonctionnalités fonctionnent correctement. Chaque fonctionnalité est testé et permet de vérifier à la fois les résultats attendus, mais également les erreurs possibles dans l'application. Ils valident le bon fonctionnement des fonctionnalités implémentés telles que :
+
+- la redirection vers la page de connexion au démarrage
+- la navigation entre les différentes pages 
+- la création d'un compte utilisateur
+- la connexion/déconnexion à un compte utilisateur
+- l'affichage du profil utilisateur
+- la création/modification d'un événement
+- l'affichage des événements de l'utilisateur
+- l'affichage des informations d'un événement
+- l'affichage de la liste des invités
+- le contrôle d'accès à certaines ressources en fonction du status de l'utilisateur
+
+[Lien vers le code des tests end-to-end](https://github.com/hugotnbx/projet_dev3_soiree/blob/main/mobile/src/protractor/spec.js)
 
 # 3. Rapport de test et interprétation
 
@@ -61,12 +78,48 @@ _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
+Tests liés à l'affichage des anciens événements.
+
+Nombre de tests : 4
+
+[Lien vers le code des tests](https://github.com/hugotnbx/projet_dev3_soiree/blob/main/mobile/src/app/tab5/tab5.page.spec.ts)
+
 ## 4.2 Etudiant 2
+
+Tests liés à la gestion des différents rôles utilisateurs.
+
+Nombre de tests : 8
+
+[Lien vers le code des tests](https://github.com/hugotnbx/projet_dev3_soiree/blob/main/mobile/src/app/components/evenement/evenement.component.spec.ts)
 
 ## 4.3 Etudiant 3
 
+Tests liés à l'action d'un utilisateur de rejoindre un événement. 
+
+Nombre de tests : 8
+
+[Lien vers le code des tests](https://github.com/hugotnbx/projet_dev3_soiree/blob/main/mobile/src/app/components/rejoindre-event/rejoindre-event.component.spec.ts)
+
 ## 4.4 Etudiant 4
+
+Tests liés à l'affichage des informations générales relatives à un événement.
+
+Nombre de tests : 14
+
+[Lien vers le code des tests](https://github.com/hugotnbx/projet_dev3_soiree/blob/main/mobile/src/app/components/evenement/evenement.component.spec.ts)
 
 ## 4.5 Etudiant 5
 
+Tests liés à la modification d'un événement.
+
+Nombre de tests : 11
+
+[Lien vers le code des tests](https://github.com/hugotnbx/projet_dev3_soiree/blob/main/mobile/src/app/components/update-event/update-event.component.spec.ts)
+
 ## 4.6 Etudiant 6
+
+Tests liés à la création d'un événement.
+
+Nombre de tests : 15
+
+[Lien vers le code des tests](https://github.com/hugotnbx/projet_dev3_soiree/blob/main/mobile/src/app/tab2/tab2.page.spec.ts)
