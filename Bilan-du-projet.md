@@ -1,5 +1,6 @@
 # 0. Lien de la vidéo de présentation du projet 
-_[La vidéo doit être déposée dans votre canal d'équipe Teams]_
+
+[Lien de la vidéo de présentation du projet](https://ephec.sharepoint.com/:v:/r/sites/DevIII-tudiants2024-G03-Soires/Documents%20partages/J03%20-%20Soir%C3%A9es/Vide%CC%81o%20pre%CC%81sentation%20finale.mov?csf=1&web=1&e=VHe5xY)
 
 # 1. Bilan de la web app réalisée
 
