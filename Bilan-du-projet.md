@@ -25,16 +25,16 @@ _[Y a-t-il eu des changements d'architecture durant le projet, pour quelles rais
 
 | Type de tâche   | Etudiant 1 | Etudiant 2 | Etudiant 3 | Etudiant 4 | Etudiant 5 | Etudiant 6 |
 |-----------------|------------|------------|------------|------------|------------|------------|
-| Formation       | 0          | 10         | 20         | 20         | 10         | 20         |
-| Analyse US      | 0          | 5          | 10         | 10         | 5          | 10         |
+| Formation       | 15         | 10         | 20         | 20         | 10         | 20         |
+| Analyse US      | 5          | 5          | 10         | 10         | 5          | 10         |
 | Réunion         | 15         | 10         | 20         | 20         | 10         | 20         |
-| Backend         | 0          | 10         | 65         | 50         | 10         | 65         |
-| Backend DB      | 0          | 5          | 15         | 10         | 5          | 5          |
-| Backend API     | 0          | 5          | 50         | 40         | 5          | 60         |
-| Frontend        | 0          | 25         | 60         | 80         | 40         | 60         |
+| Backend         | 15         | 10         | 65         | 60         | 10         | 65         |
+| Backend DB      | 5          | 5          | 15         | 10         | 5          | 5          |
+| Backend API     | 10         | 5          | 50         | 50         | 5          | 60         |
+| Frontend        | 30         | 25         | 60         | 70         | 40         | 60         |
 | Rédaction wiki  | 0          | 0          | 5          | 20         | 0          | 5          |
-| Powerpoint/vidéo| 0          | 5          | 10         | 0          | 5          | 0          |
-| **Total**       | **15**     | **65**     | **190**    | **200**    | **80**     | **180**    |
+| Powerpoint/vidéo| 5          | 5          | 10         | 0          | 5          | 0          |
+| **Total**       | **80**     | **65**     | **190**    | **200**    | **80**     | **180**    |
 
 # Bilans individuels
 
