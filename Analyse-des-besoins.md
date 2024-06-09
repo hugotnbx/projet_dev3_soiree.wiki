@@ -73,8 +73,6 @@ Il y a donc une vraie valeur ajoutée pour l'utilisateur grâce à cette applica
 
 ## 2.7. Objectifs long terme de ce projet 
 
-_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
-
 L'objectif du client est de déployer cette application sur le Play Store et sur l'App store. L'application sera dans un premier temps seulement disponible en Belgique. Elle sera potentiellement adaptée plus tard pour être utilisable en France ou encore plus largement en Europe. 
 
 ## 2.8. Présentation des principes de conception UI et du Design
