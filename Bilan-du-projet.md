@@ -11,17 +11,19 @@ _[Y a-t-il eu des changements d'architecture durant le projet, pour quelles rais
 
 # 2. Bilan de la Collaboration
 
-[Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
-
 ## Bilan de l'organisation du groupe
+
+La communication et l'organisation au sein du groupe n'étaient initialement pas bonnes. Nous avons augmenté le nombre de réunions par semaine pour tenter de remédier à ce problème. Nous avons adopté un rythme d'au moins une réunion en présentiel et une en distanciel par semaine. Cela nous a permis de mieux collaborer et de mieux nous organiser. Grâce à cela, chacun a mieux compris sur quoi il devait travailler et savait sur quoi les autres travaillaient en même temps.
 
 ## Bilan de l'utilisation de Git
 
+L'utilisation de git a été un des points forts dans la réalisation de ce projet. L'utilisation du workflow Gitflow a bien fonctionné chez nous. Nous avons bien réussi à le mettre en place et a globalement respecter son utilisation. Pouvoir chacun développer son US sur sa branche sans impacté le travail des autres était vraiment pratique. Nous ne regrettons pas ce choix. 
+
 ## Bilan de l'utilisation du gestionnaire de tâches
 
-## Temps consacré au projet 
+Concernant le gestionnaire de tâches, nous avons eu du mal à l'utiliser. Il est complété, mais n'a pas été utilisé de manière optimale. Nous n'avions pas le réflexe de chercher une nouvelle US à réaliser dans son backlog. Si nous devions recommencer le projet, nous utiliserions celui-ci de manière beaucoup plus intelligente, car nous nous sommes rendu compte trop tard qu'il était précieux et qu'il pouvait être très pratique.
 
-[Tableau à adapter à votre projet sur base de vos timesheets]
+## Temps consacré au projet 
 
 | Type de tâche   | Etudiant 1 | Etudiant 2 | Etudiant 3 | Etudiant 4 | Etudiant 5 | Etudiant 6 |
 |-----------------|------------|------------|------------|------------|------------|------------|
@@ -35,7 +37,3 @@ _[Y a-t-il eu des changements d'architecture durant le projet, pour quelles rais
 | Rédaction wiki  | 0          | 0          | 5          | 20         | 0          | 5          |
 | Powerpoint/vidéo| 5          | 5          | 10         | 0          | 5          | 0          |
 | **Total**       | **80**     | **65**     | **190**    | **200**    | **80**     | **180**    |
-
-# Bilans individuels
-
-_[Ne pas oublier de remettre le formulaire individuel qui fera office de rapport individuel.]_
