@@ -31,5 +31,5 @@ L'application vise à simplifier l'organisation d'événements privés face aux 
 * [Gestionnaire de temps](https://url_to_fill)
 * [Fichier de suivi](https://ephec.sharepoint.com/:x:/r/sites/DevIII-tudiants2024-G03-Soires/Documents%20partages/J03%20-%20Soir%C3%A9es/G03_2T-Web-2024_Suivi-coaching.xlsx?d=wfe39bbf634ac45c8bed9746192b51776&csf=1&web=1&e=J59zDV)
 * [Documentation de l'API](https://iziplan.l2-1.ephec-ti.be:64000/api)
-* [Vidéo de présentation du projet final](https://url_to_fill)
+* [Vidéo de présentation du projet final](https://ephec.sharepoint.com/:v:/r/sites/DevIII-tudiants2024-G03-Soires/Documents%20partages/J03%20-%20Soir%C3%A9es/Vide%CC%81o%20pre%CC%81sentation%20finale.mov?csf=1&web=1&e=VHe5xY)
 * ...
