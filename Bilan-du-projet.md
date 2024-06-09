@@ -36,4 +36,4 @@ Concernant le gestionnaire de tâches, nous avons eu du mal à l'utiliser. Il es
 | Frontend        | 30         | 25         | 60         | 70         | 40         | 60         |
 | Rédaction wiki  | 0          | 0          | 5          | 20         | 0          | 5          |
 | Powerpoint/vidéo| 5          | 5          | 10         | 0          | 5          | 0          |
-| **Total**       | **80**     | **65**     | **190**    | **200**    | **80**     | **180**    |
+| **Total**       | **80h**     | **65h**     | **190h**    | **200h**    | **80h**     | **180h**    |
