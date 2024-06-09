@@ -3,11 +3,11 @@ _[La vidéo doit être déposée dans votre canal d'équipe Teams]_
 
 # 1. Bilan de la web app réalisée
 
-_[Etes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ? Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous ? Que faudrait-il ajouter ? ]_
+Nous sommes globalement satisfaits du résultat de ce projet. Bien que le projet ne soit pas entièrement terminé et pourrait être amélioré en dehors du cadre du cours, les fonctionnalités principales de l'application attendues par le client sont présentes et fonctionnelles.
 
-_[Y a-t-il des bugs résiduelles ou une dette technique ? Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
+Chacune des phases du projet a été correctement menée à bien. Le client est content du résultat atteint jusqu'à présent. Nous partageons également cette satisfaction, même si nous voyons encore des possibilités d'amélioration. Pour aller plus loin, nous pourrions ajouter les fonctionnalités supplémentaires qui seraient encore à discuter avec le client, optimiser l'interface utilisateur, et renforcer la sécurité de l'application.
 
-_[Y a-t-il eu des changements d'architecture durant le projet, pour quelles raisons ?]_
+Cependant, il reste quelques bugs résiduels. Certaines fonctionnalités ont des comportements inattendus dans des cas particuliers. Certaines parties du code pourraient également être refactorisées pour améliorer la qualité et la lisibilité de celui-ci.
 
 # 2. Bilan de la Collaboration
 
