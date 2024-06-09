@@ -27,7 +27,7 @@ Concernant notre méthodologie de test globale, nous avons tenté d'adopter une 
 
 Outil de test : Jasmine, Karma
 
-Les tests unitaires sont réalisés pour chaque composant de notre application. En utilisant Jasmine avec Karma, nous écrivons des tests pour vérifier le comportement des unités de code individuelles, comme les fonctions ou les méthodes de classe. Cela nous permet de nous assurer que chaque morceau de code fonctionne correctement de manière isolée, ce qui facilite le débogage et la maintenance à long terme.
+Les tests unitaires sont réalisés pour chaque composant de notre application. Nous écrivons des tests pour vérifier le comportement des unités de code individuelles, comme les fonctions ou les méthodes de classe. Cela nous permet de nous assurer que chaque morceau de code fonctionne correctement de manière isolée, ce qui facilite le débogage et la maintenance à long terme.
 
 ## Tests d'intégration
 
