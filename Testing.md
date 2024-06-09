@@ -21,31 +21,43 @@ INDIVIDUEL
 
 # 1. Présentation globale des tests
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+Concernant notre méthodologie de test globale, nous avons tenté d'adopter une approche complète en utilisant une combinaison de différents types de tests, notamment les tests unitaires, les tests d'intégration et les tests end-to-end. Chaque type de test offre des avantages spécifiques pour garantir la qualité et la fiabilité de notre application. Voici les différents types de tests que nous avons réalisés, ainsi que les technologies utilisées pour chacun.
+
+## Tests unitaires
+
+Outil de test : Jasmine, Karma
+
+Les tests unitaires sont réalisés pour chaque composant de notre application. En utilisant Jasmine avec Karma, nous écrivons des tests pour vérifier le comportement des unités de code individuelles, comme les fonctions ou les méthodes de classe. Cela nous permet de nous assurer que chaque morceau de code fonctionne correctement de manière isolée, ce qui facilite le débogage et la maintenance à long terme.
+
+## Tests d'intégration
+
+Outil de test : Jasmine, TestBed
+
+Bien que moins nombreux que les tests unitaires, nous avons également réalisé des tests d'intégration pour certains composants clés de notre application. En utilisant Jasmine avec TestBed, nous évaluons comment les différentes parties de l'application interagissent entre elles. Cela nous permet de détecter et de résoudre les problèmes qui peuvent survenir lorsque plusieurs unités de code sont combinées, assurant ainsi la cohérence de l'ensemble du système.
+
+## Tests end-to-end
+
+Outil de test : Protractor, Selenium
+
+Les tests E2E sont réalisés pour simuler le comportement réel des utilisateurs sur l'application. En utilisant Protractor avec Selenium, nous automatisons les interactions avec l'interface utilisateur, comme la navigation entre les pages et la saisie de données. Cela nous permet de vérifier que l'application fonctionne correctement dans son ensemble, du point de vue de l'utilisateur final.
 
 # 2. Tests effectués
 
 ## 2.1 Tests unitaires : Outils et Bilan
 
-[A indiquer : 
-- l'outil de test
-- le nombre de test, 
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-- si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-]
+Outil de test : Jasmine, Karma
+
+Nous avons réalisé des tests unitaires pour chaque component de notre application lorsque ceux-ci étaient possibles. Ces tests évaluent chaque unité de code de manière isolée pour garantir son bon fonctionnement, indépendamment des autres parties de l'application. Cela nous permet de détecter rapidement et de corriger les éventuels problèmes.
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
-[Idem]
+Outil de test : Jasmine, TestBed
 
+Nous avons effectué des tests d'intégration pour certains components clés de notre application. Bien que moins nombreux que les tests unitaires, ces tests nous permettent d'évaluer comment plusieurs unités de code interagissent ensemble. Cela nous permet de vérifier que les différentes parties de l'application fonctionnent correctement lorsqu'elles sont combinées.
 
 ## 2.3 Tests end-to-end : Bilan 
 
-Outil de test : Protractor
+Outil de test : Protractor, Selenium
 
 Nombre de tests : 41
 
@@ -71,12 +83,6 @@ Les tests end-to-end réalisés couvrent les différents aspects de l'applicatio
 # 4. Tests individuels (a priori pour US personnelles)
 
 ## 4.1 Etudiant 1
-
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
-
-_[Lien vers le code de test produit par l'étudiant]_
-
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
 Tests liés à l'affichage des anciens événements.
 
